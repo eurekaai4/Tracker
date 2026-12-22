@@ -1,0 +1,10 @@
+{
+  "name": "My Space",
+  "short_name": "My Space",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f2f5",
+  "theme_color": "#f7eef3",
+  "description": "A little room to grow."
+}
